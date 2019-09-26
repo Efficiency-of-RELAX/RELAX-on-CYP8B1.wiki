@@ -25,3 +25,4 @@ Certain packages can be installed from both the 'apt-utility' of Linux and their
       sudo chmod 777 /usr/bin/mafft
       mafft
 
+

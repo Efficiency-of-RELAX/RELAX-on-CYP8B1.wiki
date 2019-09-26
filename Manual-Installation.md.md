@@ -24,17 +24,4 @@ Certain packages can be installed from both the 'apt-utility' of Linux and their
       sudo cp mafft /usr/bin/
       sudo chmod 777 /usr/bin/mafft
       mafft
-- [CLUSTALW](http://www.clustal.org/)  v2.0.12
 
-  - ClustalW - command line version.  
-  - ClustalX - graphical version of Clustal. 
-  - Current latest version - ClustalW2. 
-  - But here we have to use ClustalW & not ClustalW2 - because Guidance don't support ClustalW2.
-  - Installation 
-    - Top command - ClustalW2 
-    - Bottom command - ClustalW
- 
-      wget http://www.clustal.org/download/current/clustalw-2.1-linux-x86_64-libcppstatic.tar.gz
-      tar xvzf clustalw-2.1-linux-x86_64-libcppstatic.tar.gz
-      sudo cp clustalw2 /usr/bin/
-      clustalw2
